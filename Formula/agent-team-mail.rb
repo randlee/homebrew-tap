@@ -1,24 +1,24 @@
 class AgentTeamMail < Formula
   desc "CLI for local agent team mail workflows"
   homepage "https://github.com/randlee/atm-core"
-  version "1.7.0"
+  version "1.7.2"
   license "MIT OR Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/randlee/atm-core/releases/download/v1.7.0/atm_1.7.0_aarch64-apple-darwin.tar.gz"
-      sha256 "e5b4e81b60ba02935660f9e102e9fd6cc5a0504adef457aae3afe7fed85ec31f"
+      url "https://github.com/randlee/atm-core/releases/download/v1.7.2/atm_1.7.2_aarch64-apple-darwin.tar.gz"
+      sha256 "b75eea322b29689fb5bbf753b2794cd8322ef8412ba0f850d9a07d474f126c52"
     end
 
     on_intel do
-      url "https://github.com/randlee/atm-core/releases/download/v1.7.0/atm_1.7.0_x86_64-apple-darwin.tar.gz"
-      sha256 "92504ca6e2e384b2a72cda443b45d313b6a5673333700a33ec3b0d1a639004c5"
+      url "https://github.com/randlee/atm-core/releases/download/v1.7.2/atm_1.7.2_x86_64-apple-darwin.tar.gz"
+      sha256 "d60e4a4b9781fa3158b974b601d3eaa70e7b69b72c4474456a45bd47a9c0712c"
     end
   end
 
   on_linux do
-    url "https://github.com/randlee/atm-core/releases/download/v1.7.0/atm_1.7.0_x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "8d6523774ef0c51641ddb04bf2dc89a2c7f8056ce3d0a78079da7bd34f0d5d38"
+    url "https://github.com/randlee/atm-core/releases/download/v1.7.2/atm_1.7.2_x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "0d94302c7733fd491843cd34e68ac72db52a75a1907f0f2344d2dcaeedae7678"
   end
 
   def install
