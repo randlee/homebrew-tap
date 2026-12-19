@@ -1,24 +1,24 @@
 class Docli < Formula
   desc "Language-agnostic CLI documentation generator: HTML + Markdown from a neutral command-tree JSON"
   homepage "https://github.com/randlee/docli"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/randlee/docli/releases/download/v0.2.0/docli_0.2.0_aarch64-apple-darwin.tar.gz"
-      sha256 "6ad1e492068dd17ff76afefcce707f81080c2ed5a609ff9547af938050ba32b4"
+      url "https://github.com/randlee/docli/releases/download/v0.3.0/docli_0.3.0_aarch64-apple-darwin.tar.gz"
+      sha256 "eb3cfc1beb82afca92179fce0af92cfcf34aa8a01b912b8092839b2f650ec7a0"
     end
 
     on_intel do
-      url "https://github.com/randlee/docli/releases/download/v0.2.0/docli_0.2.0_x86_64-apple-darwin.tar.gz"
-      sha256 "b7b41b0decc6462b455a6985a09e040e9ad45ccee8b9a58f077bc0eed9167f5b"
+      url "https://github.com/randlee/docli/releases/download/v0.3.0/docli_0.3.0_x86_64-apple-darwin.tar.gz"
+      sha256 "00ad835cf2608189feb63f6e50ab7d47b53b93995b260be22fef00deff7f86af"
     end
   end
 
   on_linux do
-    url "https://github.com/randlee/docli/releases/download/v0.2.0/docli_0.2.0_x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "32f2e7b1c7308741c14ac14d11f1c33e9de8b7f1fb946ca5420ae31ea5f77b73"
+    url "https://github.com/randlee/docli/releases/download/v0.3.0/docli_0.3.0_x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "babefde1f71f15788704e02ada75b46ec561cfee313b7820fd47622b087c075a"
   end
 
   def install
