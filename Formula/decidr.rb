@@ -1,24 +1,24 @@
 class Decidr < Formula
   desc "TypeSafe decision client (decidr), sitr tree-sitter CLI, workspace crates, and Python bindings for Synaptic Canvas agents"
   homepage "https://github.com/randlee/sc-agent"
-  version "0.6.0"
+  version "0.6.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/randlee/sc-agent/releases/download/v0.6.0/sc-agent_0.6.0_aarch64-apple-darwin.tar.gz"
-      sha256 "695c1ba4b4e157631a98e1e6ff86dc476fc18b5313b6db8f5834c2721a615386"
+      url "https://github.com/randlee/sc-agent/releases/download/v0.6.3/sc-agent_0.6.3_aarch64-apple-darwin.tar.gz"
+      sha256 "d11c2224625572b501e7a8f8a5b3b56fb2a0b3e4b0bd83c9dba162f77743b1cd"
     end
 
     on_intel do
-      url "https://github.com/randlee/sc-agent/releases/download/v0.6.0/sc-agent_0.6.0_x86_64-apple-darwin.tar.gz"
-      sha256 "d072683f9e84996c5f17785ddf33778780af3c1054c78043cee73e8ea95142ea"
+      url "https://github.com/randlee/sc-agent/releases/download/v0.6.3/sc-agent_0.6.3_x86_64-apple-darwin.tar.gz"
+      sha256 "28d297732a5b2933f68d1e3a7a4390992b10ffcdf661e339118a89f5fed290cd"
     end
   end
 
   on_linux do
-    url "https://github.com/randlee/sc-agent/releases/download/v0.6.0/sc-agent_0.6.0_x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "891c1cfe6f9cda55b58e18ba5b72403ac3a89e611a04c632a18faf3fcabba0bf"
+    url "https://github.com/randlee/sc-agent/releases/download/v0.6.3/sc-agent_0.6.3_x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "396706383ddbd4be40b40ec47c918bdb9c0038725ef839b1f58ecc2c308f0011"
   end
 
   def install
