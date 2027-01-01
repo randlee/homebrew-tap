@@ -1,25 +1,25 @@
 class Trus < Formula
   desc "Versioned type contracts with evidence and release review"
   homepage "https://github.com/randlee/trus"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/randlee/trus/releases/download/v0.1.2/trus_0.1.2_aarch64-apple-darwin.tar.gz"
-      sha256 "f9c1cb043656296df9e79e73c3953b494de351dc6a09d75d91ac5b8b83f48239"
+      url "https://github.com/randlee/trus/releases/download/v0.1.3/trus_0.1.3_aarch64-apple-darwin.tar.gz"
+      sha256 "1500a9c9f1dafaa91e09fad3b3829063822dcfffa0cfa81f325a2c8e2fe6c8ea"
     end
 
     on_intel do
-      url "https://github.com/randlee/trus/releases/download/v0.1.2/trus_0.1.2_x86_64-apple-darwin.tar.gz"
-      sha256 "23709e6e9aa7fcdf7d3f6100785153e22578fc6688997e285a0f6c63e7dc1999"
+      url "https://github.com/randlee/trus/releases/download/v0.1.3/trus_0.1.3_x86_64-apple-darwin.tar.gz"
+      sha256 "9dc39bbcd7e5fe4ea899792934e981a4a909687a793698ade5413bd5710cd976"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/randlee/trus/releases/download/v0.1.2/trus_0.1.2_x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "222219b229327e95af316aaa658bfa1516ddf4af2d629eff6ec5eb67a5fce07c"
+    url "https://github.com/randlee/trus/releases/download/v0.1.3/trus_0.1.3_x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "e4859bc8aa71f30ae06a07072ac628a0dba45178eef391cc119e5f5251ca7471"
   end
 
   def install
